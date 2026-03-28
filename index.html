@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jeeves — autonomous garden robotics. We are seeking investment partners to continue product development.">
+  <title>Jeeves — The Garden Robot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="hero" role="banner">
+    <div class="hero__video-wrap" aria-hidden="true">
+      <video
+        class="hero__video"
+        autoplay
+        muted
+        loop
+        playsinline
+      >
+        <source src="assets/hero-background.mov" type="video/quicktime">
+      </video>
+      <div class="hero__scrim"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Hageroboten</p>
+      <h1 class="hero__title">Jeeves</h1>
+      <p class="hero__subtitle">The garden robot — intelligent automation for outdoor care, designed for the future of the home garden.</p>
+      <div class="hero__cta-row">
+        <a class="btn btn--primary" href="#investment">Partner with us</a>
+        <a class="btn btn--ghost" href="mailto:jeeves@hageroboten.no">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--invest" id="investment" aria-labelledby="investment-heading">
+      <div class="section__inner">
+        <div class="invest-card">
+          <p class="invest-card__label">Investment opportunity</p>
+          <h2 id="investment-heading">Development continues with the right partners</h2>
+          <p>Jeeves is at a stage where focused engineering and field validation require capital. We are actively seeking investors who share our vision for autonomous outdoor robotics and sustainable garden maintenance.</p>
+          <p>If you are interested in supporting the next phase of hardware, software, and go-to-market work, we would like to speak with you.</p>
+          <a class="btn btn--primary" href="mailto:jeeves@hageroboten.no?subject=Investment%20inquiry%20%E2%80%94%20Jeeves">Discuss investment</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-heading">
+      <div class="section__inner">
+        <h2 id="about-heading">Why Jeeves</h2>
+        <p>We combine robust outdoor robotics with a product mindset shaped by real garden use cases — so homeowners spend less time on repetitive yard work and more time enjoying their space.</p>
+        <div class="grid-2">
+          <div class="feature">
+            <h3>Autonomous operation</h3>
+            <p>Designed to navigate complex garden environments with minimal supervision.</p>
+          </div>
+          <div class="feature">
+            <h3>Built to last outdoors</h3>
+            <p>Hardware and software tuned for weather, terrain, and long runtimes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" aria-labelledby="contact-heading">
+      <div class="section__inner">
+        <h2 id="contact-heading">Contact</h2>
+        <p>For investment discussions, partnerships, or press inquiries:</p>
+        <a class="contact-email" href="mailto:jeeves@hageroboten.no">jeeves@hageroboten.no</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Jeeves</strong> — the garden robot · © <span id="y"></span></p>
+  </footer>
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
