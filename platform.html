@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The Jeeves platform — robots, tools, software, cloud, data, and partnerships.">
+  <title>Platform — Jeeves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-shell">
+  <header class="site-nav site-nav--solid" aria-label="Primary">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Jeeves</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="robot.html">The Robot</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="use-cases.html">Use Cases</a></li>
+        <li><a href="platform.html" class="is-active">Platform</a></li>
+        <li><a href="company.html">Company</a></li>
+        <li><a href="investors.html">Investors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="page-hero__inner">
+      <p class="page-hero__eyebrow">Ecosystem</p>
+      <h1>Platform</h1>
+      <p>Jeeves is positioned as a robotics technology company: hardware, software, and services form a scalable ecosystem — not a one-off device.</p>
+    </div>
+  </div>
+
+  <main class="page-main section">
+    <div class="section__inner">
+      <div class="card-grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem">
+        <div class="info-card">
+          <h3>Robots</h3>
+          <p>Autonomous field units designed for outdoor duty cycles and fleet operations.</p>
+        </div>
+        <div class="info-card">
+          <h3>Tools</h3>
+          <p>Modular attachments for different maintenance tasks and future verticals.</p>
+        </div>
+        <div class="info-card">
+          <h3>Software</h3>
+          <p>Mission planning, updates, and behaviour improvements delivered over the air.</p>
+        </div>
+        <div class="info-card">
+          <h3>Cloud services</h3>
+          <p>Monitoring, configuration, and subscription-based capabilities for operators.</p>
+        </div>
+        <div class="info-card">
+          <h3>Data</h3>
+          <p>Operational data to improve reliability and open future data-service models.</p>
+        </div>
+        <div class="info-card">
+          <h3>Fleet management</h3>
+          <p>Tooling for organisations running multiple units across sites.</p>
+        </div>
+        <div class="info-card">
+          <h3>Technology licensing</h3>
+          <p>Partners can integrate stack components under commercial terms.</p>
+        </div>
+        <div class="info-card">
+          <h3>Partners</h3>
+          <p>Distribution, service, and co-development relationships as we scale.</p>
+        </div>
+      </div>
+
+      <div class="prose" style="margin-top:2.5rem">
+        <h2>Business model alignment</h2>
+        <p>Revenue streams include robot sales, software subscriptions, service agreements, accessories and tools, technology licensing, robot-as-a-service leasing, and future data services — aligned with a long-term platform strategy.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Jeeves</strong> — autonomous outdoor robotics · <a href="contact.html">jeeves@hageroboten.no</a> · © <span id="y"></span></p>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

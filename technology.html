@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jeeves technology — navigation, AI, predictive maintenance, modular tools, and cloud.">
+  <title>Technology — Jeeves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-shell">
+  <header class="site-nav site-nav--solid" aria-label="Primary">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Jeeves</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="robot.html">The Robot</a></li>
+        <li><a href="technology.html" class="is-active">Technology</a></li>
+        <li><a href="use-cases.html">Use Cases</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="company.html">Company</a></li>
+        <li><a href="investors.html">Investors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="page-hero__inner">
+      <p class="page-hero__eyebrow">Platform stack</p>
+      <h1>Technology</h1>
+      <p>Satellite-less navigation, visual AI, predictive maintenance, and modular hardware — built for scalable outdoor robotics.</p>
+    </div>
+  </div>
+
+  <main class="page-main section">
+    <div class="section__inner">
+      <div class="split" style="margin-bottom:3rem">
+        <div class="media-frame">
+          <img src="assets/images/jeeves-dual-slope.jpg" width="1960" height="1280" alt="Jeeves prototypes navigating uneven outdoor terrain" loading="lazy">
+        </div>
+        <div class="prose">
+          <h2>Navigation technology</h2>
+          <p>Jeeves is designed to operate without reliance on GPS or installation of perimeter cables — enabling deployment in semi-structured outdoor spaces where those approaches are impractical.</p>
+        </div>
+      </div>
+
+      <div class="card-grid card-grid--3" style="margin-bottom:2.5rem">
+        <div class="info-card">
+          <h3>Visual AI</h3>
+          <p>Camera-based perception and learning support robust behaviour in changing light, vegetation, and weather.</p>
+        </div>
+        <div class="info-card">
+          <h3>Predictive maintenance</h3>
+          <p>Health monitoring and usage signals help reduce downtime across a fleet.</p>
+        </div>
+        <div class="info-card">
+          <h3>Adaptive algorithms</h3>
+          <p>Software updates improve performance over time as more operating hours accumulate.</p>
+        </div>
+      </div>
+
+      <div class="prose">
+        <h2>Human-friendly robotics</h2>
+        <p>Motion planning and interaction patterns prioritise predictability and safety in spaces shared with people — a core requirement for adoption in residential and municipal contexts.</p>
+
+        <h2>Modular tool system</h2>
+        <p>Hardware interfaces and software missions are structured so new tools can be added without redesigning the entire robot — supporting a platform business model across applications.</p>
+
+        <h2>Cloud platform</h2>
+        <p>Remote monitoring, mission configuration, and fleet-oriented workflows connect field robots to operators and partners. Subscriptions and services are part of the long-term revenue model alongside hardware.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Jeeves</strong> — autonomous outdoor robotics · <a href="contact.html">jeeves@hageroboten.no</a> · © <span id="y"></span></p>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jeeves robot — capabilities, tools, navigation, safety, and specifications.">
+  <title>The Robot — Jeeves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-shell">
+  <header class="site-nav site-nav--solid" aria-label="Primary">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Jeeves</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="robot.html" class="is-active">The Robot</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="use-cases.html">Use Cases</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="company.html">Company</a></li>
+        <li><a href="investors.html">Investors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="page-hero__inner">
+      <p class="page-hero__eyebrow">Product</p>
+      <h1>The Robot</h1>
+      <p>Human-friendly autonomous hardware designed for outdoor maintenance — from modular tools to self-charging operation.</p>
+    </div>
+  </div>
+
+  <main class="page-main section">
+    <div class="section__inner">
+      <div class="split split--flip" style="margin-bottom:3rem">
+        <div class="prose">
+          <h2>Robot overview</h2>
+          <p>Jeeves is a compact autonomous robot built for repetitive outdoor tasks. Tank-style treads handle uneven terrain; a modular front end supports task-specific tools; onboard sensing and compute enable cable-free and GPS-free navigation in dynamic environments.</p>
+        </div>
+        <div class="media-frame">
+          <img src="assets/images/jeeves-outdoor-1.jpg" width="1200" height="800" alt="Jeeves robot in a garden with spring blossoms" loading="lazy">
+        </div>
+      </div>
+
+      <div class="prose">
+        <h2>Tasks and capabilities</h2>
+        <ul>
+          <li>Slug and weed removal using dedicated tools</li>
+          <li>Path and grass maintenance workflows</li>
+          <li>Routine outdoor maintenance missions</li>
+          <li>Autonomous task planning and execution</li>
+          <li>Weather-resistant outdoor operation</li>
+        </ul>
+
+        <h2>Navigation and charging</h2>
+        <p>Navigation does not rely on perimeter cables or GPS. Visual and proprioceptive sensing support localisation and obstacle handling. The robot returns to charge autonomously so fleets can run recurring schedules with minimal manual intervention.</p>
+
+        <h2>Tool system</h2>
+        <p>Tools are modular and swappable so one platform can address different maintenance jobs over time — aligning hardware investment with a growing application roadmap.</p>
+
+        <h2>Safety</h2>
+        <p>Safety systems are designed for operation near people and pets: human-friendly motion profiles, sensing for unexpected obstacles, and behaviour tuned for shared outdoor spaces.</p>
+
+        <h2>Specifications (target directions)</h2>
+        <ul>
+          <li>Autonomous navigation without cable or GPS</li>
+          <li>Visual navigation using cameras and AI</li>
+          <li>Tracks for terrain handling</li>
+          <li>Automatic charging</li>
+          <li>Remote monitoring and fleet-ready architecture</li>
+        </ul>
+      </div>
+
+      <h2 class="section-title">Field photos</h2>
+      <div class="gallery">
+        <div class="media-frame"><img src="assets/images/jeeves-dual-slope.jpg" width="1960" height="1280" alt="Two Jeeves prototypes on a slope" loading="lazy"></div>
+        <div class="media-frame"><img src="assets/images/jeeves-outdoor-2.jpg" width="1200" height="800" alt="Jeeves robot outdoors" loading="lazy"></div>
+        <div class="media-frame"><img src="assets/images/jeeves-detail.jpeg" width="1200" height="800" alt="Jeeves robot detail" loading="lazy"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Jeeves</strong> — autonomous outdoor robotics · <a href="contact.html">jeeves@hageroboten.no</a> · © <span id="y"></span></p>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jeeves company — vision, mission, and collaboration.">
+  <title>Company — Jeeves</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page-shell">
+  <header class="site-nav site-nav--solid" aria-label="Primary">
+    <div class="site-nav__inner">
+      <a class="site-nav__brand" href="index.html">Jeeves</a>
+      <ul class="site-nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="robot.html">The Robot</a></li>
+        <li><a href="technology.html">Technology</a></li>
+        <li><a href="use-cases.html">Use Cases</a></li>
+        <li><a href="platform.html">Platform</a></li>
+        <li><a href="company.html" class="is-active">Company</a></li>
+        <li><a href="investors.html">Investors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <div class="page-hero__inner">
+      <p class="page-hero__eyebrow">About</p>
+      <h1>Company</h1>
+      <p>Building a platform for autonomous outdoor robots — safely, at scale, with partners.</p>
+    </div>
+  </div>
+
+  <main class="page-main section">
+    <div class="section__inner">
+      <div class="split" style="margin-bottom:2.5rem">
+        <div class="prose">
+          <h2>Product vision</h2>
+          <p>Enable autonomous robots to work safely and efficiently in outdoor environments where people live and work. Jeeves aims to become a platform combining hardware, AI, navigation, software, and services into a scalable ecosystem.</p>
+        </div>
+        <div class="media-frame">
+          <img src="assets/images/jeeves-outdoor-3.jpg" width="1200" height="800" alt="Jeeves robot in an outdoor garden environment" loading="lazy">
+        </div>
+      </div>
+
+      <div class="prose">
+        <h2>Mission &amp; goals</h2>
+        <ul>
+          <li>Develop an autonomous outdoor robot platform</li>
+          <li>Launch the first robot for garden and property maintenance</li>
+          <li>Ship a modular tool system and cable-free, GPS-free navigation</li>
+          <li>Build AI-based visual navigation and predictive maintenance</li>
+          <li>Enable remote monitoring and fleet management</li>
+          <li>Establish licensing and recurring revenue through subscriptions and services</li>
+        </ul>
+
+        <h2>Problems we focus on</h2>
+        <p>Repetitive outdoor maintenance, slug and weed control, grass and path upkeep, labor shortages in municipal and property services, accessibility for users who cannot perform heavy yard work, and the cost of single-purpose outdoor machines.</p>
+
+        <h2>Partners &amp; research</h2>
+        <p>We work with technology partners, pilot customers, and research collaborators as we harden the stack for real-world fleets. <a href="contact.html">Get in touch</a> to explore collaboration.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><strong>Jeeves</strong> — autonomous outdoor robotics · <a href="contact.html">jeeves@hageroboten.no</a> · © <span id="y"></span></p>
+  </footer>
+  <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+</body>
+</html>
